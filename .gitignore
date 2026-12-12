@@ -1,0 +1,11 @@
+# Local preferences
+*.kicad_prl
+
+# Temporary files
+*.lck
+*-backups/
+fp-info-cache
+
+# Operating system files
+.DS_Store
+Thumbs.db
