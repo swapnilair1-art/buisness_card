@@ -28,7 +28,7 @@
 				)
 			)
 		)
-		(property "Footprint" "easyeda2kicad:SO-8_L4.9-W3.9-P1.27-LS5.9-BL"
+		(property "Footprint" "ST25DV04KC:SO-8_L4.9-W3.9-P1.27-LS5.9-BL"
 			(at 0 -11.43 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -146,7 +146,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -10.16 1.27 0)
 				(length 2.54)
 				(name "AC0"
@@ -164,7 +164,7 @@
 					)
 				)
 			)
-			(pin input line
+			(pin passive line
 				(at -10.16 -1.27 0)
 				(length 2.54)
 				(name "AC1"
@@ -218,7 +218,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin input line
 				(at 10.16 -1.27 180)
 				(length 2.54)
 				(name "SCL"
@@ -236,7 +236,7 @@
 					)
 				)
 			)
-			(pin unspecified line
+			(pin output line
 				(at 10.16 1.27 180)
 				(length 2.54)
 				(name "GPO"
@@ -254,8 +254,6 @@
 					)
 				)
 			)
-		)
-		(symbol "ST25DV04KC-IE6S3_1_1"
 			(pin input line
 				(at 10.16 3.81 180)
 				(length 2.54)
